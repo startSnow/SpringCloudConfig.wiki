@@ -13,7 +13,7 @@ pom.xml
 服务器可以使用@EnableConfigServer批注轻松嵌入到Spring Boot应用程序中。 所以这个程序是一个配置服务器：
 
 ConfigServer.java. 
-
+~~~java
     @SpringBootApplication
     @EnableConfigServer
     public class ConfigServer {
@@ -22,6 +22,7 @@ ConfigServer.java. 
       }
     }
 
+~~~
 与所有Spring Boot应用程序一样，它默认在端口8080上运行，但您可以通过各种方式将其切换到常规端口8888。 最简单的方法是设置默认的配置库，方法是使用spring.config.name = configserver启动它（在Config Server jar中有一个configserver.yml）。 另一种方法是使用自己的application.properties，例如
 
 application.properties. 
